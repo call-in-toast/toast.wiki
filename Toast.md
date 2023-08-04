@@ -1,1 +1,1 @@
-Welcome to the toast wiki!
+### Welcome to the toast wiki!
